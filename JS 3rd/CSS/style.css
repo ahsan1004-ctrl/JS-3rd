@@ -1,0 +1,42 @@
+header{
+    background-color: #023e8a;
+}
+
+
+
+
+    footer{
+        background-color: #023e8a;
+    }
+
+
+    h1{
+        padding: 0;
+        margin: 0;
+    }
+    #out{
+        height: 228px;
+    }
+
+
+    /* main{
+        height: calc( 100vh - 142px);
+    } */
+/* Mobile first */
+main {
+    height: auto;
+}
+
+/* md and up (Bootstrap 4 & 5) */
+@media (min-width: 768px) {
+    main {
+        min-height: calc(100vh - 142px);
+    }
+}
+
+
+#ostring{
+    background-color: #023e8a;
+    height: 140px;
+
+}
